@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Properties - PrimeNest Realty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html">Agents</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Your Saved Properties</h1>
+            <p>Review the homes and commercial spaces you've favorited.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container" style="padding: 60px 0; min-height: 50vh;">
+        <div id="favorites-grid" class="property-grid">
+            <!-- Populated via JS -->
+        </div>
+        <div id="no-favorites" class="no-results" style="display: none;">
+            <h3>You haven't saved any properties yet.</h3>
+            <p>Go to the listings page to find your dream home.</p>
+            <a href="listings.html" class="btn btn-primary" style="margin-top: 20px;">Browse Listings</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 style="font-family: var(--font-secondary); font-size: 1.8rem; font-weight: 700;">Prime<span class="text-accent">Nest</span></h3>
+                    <p>Your trusted partner in finding premium residential and commercial properties.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/favorites.js"></script>
+</body>
+</html>

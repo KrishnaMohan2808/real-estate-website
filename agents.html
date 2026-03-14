@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Agents - PrimeNest Realty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 60px 0;
+        }
+        .agent-profile {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            overflow: hidden;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .agent-profile:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .agent-image-wrap {
+            height: 350px;
+            overflow: hidden;
+        }
+        .agent-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .agent-info {
+            padding: 30px;
+        }
+        .agent-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+        .agent-role {
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        .agent-contact {
+            text-align: left;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+        .agent-contact p {
+            margin-bottom: 10px;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html" class="active">Agents</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-color: var(--primary-color); color: var(--white); padding: 80px 0; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 10px; color: var(--white);">Meet Our Expert Agents</h1>
+            <p>Our dedicated team of professionals is here to guide you home.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="agents-grid">
+            
+            <div class="agent-profile">
+                <div class="agent-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=600" alt="Rahul Nair">
+                </div>
+                <div class="agent-info">
+                    <h3>Rahul Nair</h3>
+                    <div class="agent-role">Senior Property Consultant</div>
+                    <p style="color: #666; font-size: 0.9rem;">With over 12 years of experience in the Kochi real estate market, Rahul specializes in premium waterfront villas and high-end apartments.</p>
+                    <div class="agent-contact">
+                        <p>📞 +91 98765 43210</p>
+                        <p>📧 rahul.n@primenest.in</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="agent-profile">
+                <div class="agent-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" alt="Anjali Thomas">
+                </div>
+                <div class="agent-info">
+                    <h3>Anjali Thomas</h3>
+                    <div class="agent-role">Luxury Property Specialist</div>
+                    <p style="color: #666; font-size: 0.9rem;">Anjali connects discerning clients with Bangalore's finest tech-park adjacent properties and exclusively curated luxury living spaces.</p>
+                    <div class="agent-contact">
+                        <p>📞 +91 98765 43211</p>
+                        <p>📧 anjali.t@primenest.in</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="agent-profile">
+                <div class="agent-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=600" alt="Krishnan Iyer">
+                </div>
+                <div class="agent-info">
+                    <h3>Krishnan Iyer</h3>
+                    <div class="agent-role">Heritage & Commercial Expert</div>
+                    <p style="color: #666; font-size: 0.9rem;">Krishnan is the go-to authority for commercial real estate and traditional ancestral homes across Thrissur and central Kerala.</p>
+                    <div class="agent-contact">
+                        <p>📞 +91 98765 43212</p>
+                        <p>📧 krishnan.i@primenest.in</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

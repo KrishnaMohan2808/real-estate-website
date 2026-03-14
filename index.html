@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PrimeNest Realty helps buyers find premium homes across Kerala and Bangalore.">
+    <title>PrimeNest Realty - Find Your Dream Home Today</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html">Agents</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Perfect Home</h1>
+            <p>Find premium properties across Kochi, Thrissur, Bangalore, and Munnar.</p>
+            
+            <!-- Search Bar -->
+            <form class="search-bar" action="listings.html" method="GET">
+                <div class="search-input-group">
+                    <label for="location">Location</label>
+                    <select id="location" name="location">
+                        <option value="">Any Location</option>
+                        <option value="Kochi">Kochi</option>
+                        <option value="Thrissur">Thrissur</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Munnar">Munnar</option>
+                    </select>
+                </div>
+                <div class="search-input-group">
+                    <label for="type">Property Type</label>
+                    <select id="type" name="type">
+                        <option value="">Any Type</option>
+                        <option value="Villa">Villa</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="Commercial">Commercial</option>
+                        <option value="Studio">Studio</option>
+                    </select>
+                </div>
+                <div class="search-input-group">
+                    <label for="price">Max Price</label>
+                    <select id="price" name="price">
+                        <option value="">Any Range</option>
+                        <option value="5000000">Under ₹50 Lakhs</option>
+                        <option value="15000000">Under ₹1.5 Cr</option>
+                        <option value="30000000">Under ₹3 Cr</option>
+                        <option value="50000000">Under ₹5 Cr</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Search Properties</button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Featured Properties Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-subtitle">Exclusively handpicked premium listings for you.</p>
+            </div>
+            <div class="property-grid" id="featured-grid">
+                <!-- Javascript will populate this -->
+            </div>
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="listings.html" class="btn btn-primary">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section features-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Why Choose PrimeNest</h2>
+                <p class="section-subtitle">Delivering excellence in real estate across Kerala and beyond.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Trusted Experts</h3>
+                    <p>Over 15 years of industry experience helping families find their dream homes.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💎</div>
+                    <h3>Premium Listings</h3>
+                    <p>Access to exclusive off-market luxury villas, apartments, and commercial spaces.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden fees. We believe in complete honesty and straightforward deals.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Personalized Service</h3>
+                    <p>Dedicated agents assigned to guide you closely from searching to closing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Hear from Our Clients</h2>
+                <p class="section-subtitle">Don't just take our word for it.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"PrimeNest helped us find our dream villa in Kochi. The entire process was seamless and Rahul was incredibly professional."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&q=80&w=100" alt="Arun K" class="testimonial-avatar">
+                        <div class="author-info">
+                            <h4>Arun K.</h4>
+                            <span>Vila Owner, Kochi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"We were looking for an commercial retail space in Thrissur. Krishnan understood our requirements instantly."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100" alt="Sarah Menon" class="testimonial-avatar">
+                        <div class="author-info">
+                            <h4>Sarah Menon</h4>
+                            <span>Business Owner, Thrissur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Anjali helped us secure a great tech-park apartment in Bangalore. The smart-home features are exactly what we wanted."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="David S" class="testimonial-avatar">
+                        <div class="author-info">
+                            <h4>David S.</h4>
+                            <span>IT Professional, Bangalore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Properties Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Fresh on the Market</h2>
+                <p class="section-subtitle">Explore the newest homes listed this week.</p>
+            </div>
+            <div class="property-grid" id="latest-grid">
+                <!-- Javascript will populate this -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>Ready to Start Your Journey?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; color: #eee;">Contact our expert real estate consultants today.</p>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 style="font-family: var(--font-secondary); font-size: 1.8rem; font-weight: 700;">Prime<span class="text-accent">Nest</span></h3>
+                    <p>Your trusted partner in finding premium residential and commercial properties.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">IN</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                <div class="footer-col" style="padding-left: 20px;">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Property Listings</a></li>
+                        <li><a href="agents.html">Our Agents</a></li>
+                        <li><a href="about.html">About Company</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-links">
+                        <li style="color: #ccc; margin-bottom: 10px;">📍 MG Road, Ernakulam, Kochi 682015</li>
+                        <li style="color: #ccc; margin-bottom: 10px;">📧 info@primenest.in</li>
+                        <li style="color: #ccc; margin-bottom: 10px;">📞 +91 484 234 5678</li>
+                        <li style="color: #ccc;">📞 +91 98765 43210</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest property alerts.</p>
+                    <div style="display: flex; gap: 10px; margin-top: 15px;">
+                        <input type="email" placeholder="Email Address" style="padding: 10px; border-radius: 4px; border: none; flex: 1;">
+                        <button class="btn btn-primary" style="padding: 10px 15px;">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved. Example Website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

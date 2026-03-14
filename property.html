@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details - PrimeNest Realty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/property.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html">Agents</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content wrapper, hidden initially until JS populates it -->
+    <div id="property-content-wrapper" style="display: none;">
+        <div class="container property-page">
+            
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> &gt; 
+                <a href="listings.html">Properties</a> &gt; 
+                <span id="breadcrumb-title">Property Details</span>
+            </div>
+
+            <div class="property-header">
+                <div class="property-title-section">
+                    <div class="property-badge" id="prop-type-badge" style="position: relative; display: inline-block; top: 0; left: 0; margin-bottom: 15px;">Type</div>
+                    <h1 id="prop-title">Property Title</h1>
+                    <div class="property-meta">
+                        <span><span id="prop-address">Address</span></span>
+                        <span><span id="prop-beds">0</span> BHK</span>
+                        <span><span id="prop-area">0</span> sq ft</span>
+                    </div>
+                </div>
+                <div class="property-price-section">
+                    <div class="price" id="prop-price">₹0</div>
+                    <button class="btn btn-primary" id="save-prop-btn">♡ Save Property</button>
+                </div>
+            </div>
+
+            <!-- Image Gallery -->
+            <div class="gallery-container">
+                <div id="gallery-slides-container">
+                    <!-- Javascript populates slides -->
+                </div>
+                <button class="gallery-nav gallery-prev" id="gallery-prev">❮</button>
+                <button class="gallery-nav gallery-next" id="gallery-next">❯</button>
+                <div class="gallery-dots" id="gallery-dots">
+                    <!-- Javascript populates dots -->
+                </div>
+            </div>
+
+            <div class="content-grid">
+                
+                <!-- Left Column (Description, Amenities, Map) -->
+                <div class="main-details">
+                    
+                    <div class="details-section">
+                        <h2>Property Description</h2>
+                        <p id="prop-desc" style="line-height: 1.8; color: #444;">Description goes here.</p>
+                    </div>
+
+                    <div class="details-section">
+                        <h2>Premium Amenities</h2>
+                        <div class="amenities-grid" id="prop-amenities">
+                            <!-- JS populates -->
+                        </div>
+                    </div>
+
+                    <div class="details-section">
+                        <h2>Location Map</h2>
+                        <div class="map-container" id="prop-map">
+                            <!-- We will embed a generic Google Maps iframe keyed to the location string -->
+                            <iframe 
+                                id="map-iframe"
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Column (Agent, Inquiry, Calc) -->
+                <aside class="sidebar-details">
+                    
+                    <!-- Agent Card -->
+                    <div class="details-section agent-card">
+                        <h2>Contact Agent</h2>
+                        <img id="agent-photo" src="" alt="Agent Name" class="agent-photo">
+                        <h3 id="agent-name" class="agent-name">Agent Name</h3>
+                        <div id="agent-role" class="agent-role">Role</div>
+                        
+                        <div class="contact-info">
+                            <p>📞 <span id="agent-phone">+91 xxxxx xxxxx</span></p>
+                            <p>📧 <span id="agent-email">email@primenest.in</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Inquiry Form -->
+                    <div class="details-section">
+                        <h2>Inquire About This Property</h2>
+                        <form class="inquiry-form" id="inquiry-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <input type="tel" placeholder="Your Phone Number" required>
+                            <textarea id="inquiry-message" placeholder="I am interested in this property. Please contact me." required></textarea>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Mortgage Calculator -->
+                    <div class="details-section">
+                        <h2>Mortgage Calculator</h2>
+                        <div class="calc-group">
+                            <label>Property Price (₹)</label>
+                            <input type="number" id="calc-price" value="0" readonly>
+                        </div>
+                        <div class="calc-group">
+                            <label>Down Payment (%)</label>
+                            <input type="number" id="calc-down" value="20" min="0" max="100">
+                        </div>
+                        <div class="calc-group">
+                            <label>Interest Rate (%)</label>
+                            <input type="number" id="calc-rate" value="8.5" step="0.1">
+                        </div>
+                        <div class="calc-group">
+                            <label>Loan Tenure (Years)</label>
+                            <input type="number" id="calc-years" value="20" min="1" max="30">
+                        </div>
+                        
+                        <div class="emi-result">
+                            <div style="font-size: 0.9rem; color: #666; margin-bottom: 5px;">Estimated Monthly EMI</div>
+                            <div class="emi-amount" id="emi-amount">₹0</div>
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Error container if property ID not found -->
+    <div id="not-found-container" class="container not-found-msg" style="display: none;">
+        <h2>Property Not Found</h2>
+        <p>The property you are looking for does not exist or has been removed.</p>
+        <a href="listings.html" class="btn btn-primary" style="margin-top: 20px;">Back to Listings</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 style="font-family: var(--font-secondary); font-size: 1.8rem; font-weight: 700;">Prime<span class="text-accent">Nest</span></h3>
+                    <p>Your trusted partner in finding premium residential and commercial properties.</p>
+                </div>
+                <div class="footer-col" style="padding-left: 20px;">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Property Listings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/property.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Listings - PrimeNest Realty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+    <!-- Navigation (Same as index) -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html">Agents</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Property Listings</h1>
+            <p>Find your perfect home or commercial space from our premium portfolio.</p>
+        </div>
+    </header>
+
+    <!-- Listings Container -->
+    <div class="container">
+        <div class="listings-container">
+            
+            <!-- Filters Sidebar -->
+            <aside class="filters-sidebar">
+                <h3>Refine Search</h3>
+                
+                <div class="filter-group">
+                    <label for="filter-location">Location</label>
+                    <select id="filter-location">
+                        <option value="">All Locations</option>
+                        <option value="Kochi">Kochi</option>
+                        <option value="Thrissur">Thrissur</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Munnar">Munnar</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-type">Property Type</label>
+                    <select id="filter-type">
+                        <option value="">All Types</option>
+                        <option value="Villa">Villa</option>
+                        <option value="Apartment">Apartment</option>
+                        <option value="Studio">Studio</option>
+                        <option value="Commercial">Commercial</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-beds">Bedrooms</label>
+                    <select id="filter-beds">
+                        <option value="">Any</option>
+                        <option value="1">1+ BHK</option>
+                        <option value="2">2+ BHK</option>
+                        <option value="3">3+ BHK</option>
+                        <option value="4">4+ BHK</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-price">Maximum Price</label>
+                    <input type="range" id="filter-price" min="0" max="100000000" step="5000000" value="100000000">
+                    <div class="price-range-value">
+                        <span>₹0</span>
+                        <span id="price-value-display">Any</span>
+                    </div>
+                </div>
+
+                <button id="reset-filters" class="btn btn-outline" style="width: 100%;">Reset Filters</button>
+
+            </aside>
+
+            <!-- Main Results -->
+            <main class="listings-content">
+                <div class="results-header">
+                    <div class="results-count">
+                        Found <span id="results-count-number">0</span> properties
+                    </div>
+                    <div class="sort-by">
+                        <select id="sort-select">
+                            <option value="default">Sort by: Default</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="property-grid" id="listings-grid">
+                    <!-- Javascript will populate this based on filters -->
+                </div>
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Footer (Same as index) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 style="font-family: var(--font-secondary); font-size: 1.8rem; font-weight: 700;">Prime<span class="text-accent">Nest</span></h3>
+                    <p>Your trusted partner in finding premium residential and commercial properties.</p>
+                </div>
+                <div class="footer-col" style="padding-left: 20px;">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Property Listings</a></li>
+                        <li><a href="agents.html">Our Agents</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved. Example Website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/listings.js"></script>
+</body>
+</html>

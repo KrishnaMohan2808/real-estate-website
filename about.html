@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - PrimeNest Realty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            padding: 80px 0;
+            align-items: center;
+        }
+        .about-image {
+            border-radius: var(--border-radius);
+            box-shadow: 20px 20px 0 var(--accent-color);
+            margin-right: 20px; /* space for shadow */
+        }
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .about-text p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 30px;
+        }
+        .stat-box {
+            text-align: center;
+        }
+        .stat-number {
+            font-family: var(--font-secondary);
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+        .stat-label {
+            color: #666;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 768px) {
+            .about-section { grid-template-columns: 1fr; }
+            .about-image { margin-bottom: 40px; box-shadow: 10px 10px 0 var(--accent-color); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Prime<span>Nest</span></a>
+            <button class="mobile-menu-btn">☰</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Listings</a>
+                <a href="agents.html">Agents</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="favorites.html" class="fav-link">Favorites <span class="fav-badge" id="fav-count"></span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-image: linear-gradient(rgba(13, 27, 42, 0.8), rgba(13, 27, 42, 0.8)), url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&q=80&w=1600'); background-size: cover; background-position: center; color: var(--white); padding: 120px 0; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3.5rem; margin-bottom: 10px; color: var(--white);">Our Story</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;">Building local communities for over 15 years.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div class="about-section">
+            <div class="about-text">
+                <h2>Redefining Real Estate Excellence</h2>
+                <p>PrimeNest Realty was founded on a simple principle: to help buyers find premium homes across Kerala and Karnataka with unmatched transparency and personalized service.</p>
+                <p>We believe that buying or selling a property is more than just a transaction; it's a life-changing experience. That’s why our team of highly seasoned real estate professionals is dedicated to providing exceptional, personalized service for all of our clients.</p>
+                <p>We take immense pride in the relationships we build and always work relentlessly on the client’s behalf to help them achieve their real estate goals.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Years Exp.</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">1.2k</div>
+                        <div class="stat-label">Properties Sold</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">99%</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800" alt="Office Meeting" class="about-image">
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Sub CTA -->
+    <section class="section" style="background-color: var(--primary-color); color: var(--white); text-align: center;">
+        <div class="container">
+            <h2 style="color: var(--white); margin-bottom: 20px; font-size: 2.5rem;">Join Our Family of Homeowners</h2>
+            <p style="margin-bottom: 30px; font-size: 1.1rem; color: #ccc; max-width: 600px; margin-left: auto; margin-right: auto;">Our agents are ready to help you discover the perfect location for your family or business.</p>
+            <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Contact Us Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 PrimeNest Realty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
